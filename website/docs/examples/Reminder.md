@@ -22,6 +22,7 @@ Class that represents the state of the app, it contains the essential data for t
 
 <details open>
 <summary>Event class</summary>
+    
 ```
 package com.mycompany.reminder;
 
